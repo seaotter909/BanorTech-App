@@ -1,0 +1,20 @@
+{
+  "-HQfPKnYmjsCYaHOele0aoc44sY-jhw_Dbenfh99yJA": {
+    "username": "demo_empresa",
+    "tipo_cuenta": "empresa",
+    "id_usuario": null,
+    "empresa_id": "E016",
+    "recordar_sesion": false,
+    "expira_en": "2025-10-26T14:16:47.856336",
+    "creado_en": "2025-10-25T14:16:47.856355"
+  },
+  "r5kb1YfRtfuHfQN2m_SuOvqbxX2z2ac2p4GLk0s4rmc": {
+    "username": "demo_personal",
+    "tipo_cuenta": "personal",
+    "id_usuario": 1,
+    "empresa_id": null,
+    "recordar_sesion": false,
+    "expira_en": "2025-10-26T14:27:14.532080",
+    "creado_en": "2025-10-25T14:27:14.532102"
+  }
+}
